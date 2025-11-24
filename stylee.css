@@ -1,0 +1,97 @@
+    :root{
+      --accent:#ff6b35;
+      --muted: #6c757d;
+    }
+    body {
+      font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color: #212529;
+      scroll-behavior: smooth;
+    }
+
+    .topbar {
+      background: #f04e3e;
+      height: 34px;
+      color: #fff;
+      font-size: .9rem;
+      display:flex;
+      align-items:center;
+      padding:0 .85rem;
+    }
+    .topbar a { color: rgba(255,255,255,0.95); text-decoration:none; }
+
+    .masthead {
+      position: relative;
+      background-image: url(./images/pc.jpg);
+      min-height: 72vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color: #fff;
+    }
+    .masthead::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background: linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.55));
+    }
+    .masthead .container { position:relative; z-index:2; }
+    .masthead h1{
+      font-size: clamp(2rem, 5vw, 3.6rem);
+      font-weight:700;
+      letter-spacing:.4px;
+    }
+    .masthead p.lead { font-size:1.05rem; opacity:.95; }
+
+    .btn-accent {
+      background: var(--accent);
+      color:#fff;
+      border: none;
+    }
+    .btn-accent:hover { background: #ff744d; color:#fff; }
+
+    section { 
+        padding: 5rem 0;
+      background-color: #ff744d;
+
+     }
+    .section-title {
+      margin-bottom: 2rem;
+    }
+
+    .service-icon {
+      width:70px;
+      height:70px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:50%;
+      background:#f8f9fa;
+      margin-bottom:1rem;
+      font-size:1.6rem;
+      color:var(--accent);
+    }
+
+    .portfolio-item {
+      position:relative;
+      overflow:hidden;
+      border-radius:8px;
+    }
+    .portfolio-item img { width:100%; height:260px; object-fit:cover; display:block; }
+    .portfolio-caption {
+      position:absolute;
+      inset:0;
+      display:flex;
+      align-items:flex-end;
+      padding:1rem;
+      background: linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,.45) 100%);
+      color:#fff;
+      text-decoration:none;
+    }
+
+    .form-control:focus { box-shadow: none; border-color: var(--accent); }
+
+    footer { background:#0f1720; color:#cbd5e1; padding:2.5rem 0; }
+
+
+
